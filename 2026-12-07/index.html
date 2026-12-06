@@ -75,7 +75,7 @@
   h1 {
     font-family: var(--display);
     font-weight: 700;
-    font-size: clamp(34px, 7vw, 46px);
+    font-size: clamp(28px, 5vw, 38px);
     line-height: 1.05;
     margin: 0;
     text-wrap: balance;
@@ -352,6 +352,7 @@
   .b-vercel  { background: #000000; color: #fff; }
   .b-ms      { background: #0067b8; color: #fff; }
   .b-tm      { background: #3f3f46; color: #fff; }
+  .b-btc     { background: #f7931a; color: #fff; }
 </style>
 
 <style>
@@ -368,13 +369,15 @@
       <span>AI Weekly · No. 11</span>
       <span>Week 49 · Nov 30 – Dec 6, 2026</span>
     </div>
-    <h1>Anthropic and OpenAI say their models found weaknesses in internet cryptography, and the NSA says move to post-quantum now. Nvidia could not file its quarterly report. AWS put an agent's rules outside the agent.</h1>
+    <h1>AI finds cracks in encryption · Bitcoin −17% · Jensen grilled</h1>
     <p class="deck">The headlines take 30 seconds, the top five about three and a half minutes, the whole page about twelve minutes. Every item links to its source.</p>
     <div class="brands" aria-label="Sources this week">
       <span class="brand"><span class="logo b-anthropic sm" aria-hidden="true"><svg><use href="#anthropic"/></svg></span>Anthropic</span>
       <span class="brand"><span class="logo b-openai sm" aria-hidden="true"><svg><use href="#openai"/></svg></span>OpenAI</span>
       <span class="brand"><span class="logo b-clip sm" aria-hidden="true"><svg><use href="#i-quote"/></svg></span>Filippo Valsorda, Schneier, AINews</span>
       <span class="brand"><span class="logo b-nvidia sm" aria-hidden="true"><span class="mono-mark">N</span></span>Nvidia</span>
+      <span class="brand"><span class="logo b-btc sm" aria-hidden="true"><span class="mono-mark">₿</span></span>CNBC, CoinDesk</span>
+      <span class="brand"><span class="logo b-united sm" aria-hidden="true"><svg><use href="#i-bank"/></svg></span>Congress, NPR, Roll Call</span>
       <span class="brand"><span class="logo b-market sm" aria-hidden="true"><svg><use href="#i-trend"/></svg></span>AP, Yahoo Finance</span>
       <span class="brand"><span class="logo b-aws sm" aria-hidden="true"><span class="mono-mark">A</span></span>AWS</span>
       <span class="brand"><span class="logo b-claude sm" aria-hidden="true"><svg><use href="#claude"/></svg></span>Claude Code</span>
@@ -395,26 +398,28 @@
         <div>
           <div class="kicker">
             <span class="logo b-anthropic" aria-hidden="true"><svg><use href="#anthropic"/></svg></span>
-            <span class="who"><b>Anthropic and OpenAI, Filippo Valsorda</b> · Dec 2 and 5</span>
+            <span class="who"><b>NSA, Anthropic and OpenAI, CNBC, CoinDesk</b> · Dec 2 to 5</span>
             <span class="pill sec"><svg aria-hidden="true"><use href="#i-shield"/></svg>Security</span>
           </div>
-          <h3>Anthropic and OpenAI say unreleased models found weaknesses in internet cryptography, and the NSA advises moving to post-quantum now</h3>
-          <p>The Dec 5 joint statement: researchers at both labs "separately found weaknesses in some of the cryptography that protects the internet". The findings "do not affect NIST's post-quantum standards" and "aren't an immediate threat to the public". No algorithm is named, and the labs "are not publishing our methods". The NSA's Dec 2 advisory, as quoted by Filippo Valsorda (the NSA page did not open for us), recommends an "immediate transition to post-quantum cryptography".</p>
-          <p class="forus"><b>For us:</b> start the inventory the advisory asks for: which algorithms each system uses for key exchange, signatures and certificates, in our stack and in client stacks. Which algorithms are weak is not public. Catch-up list below.</p>
-          <div class="src"><a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic: joint statement</a> · <a href="https://openai.com/index/joint-statement-recent-advances-cryptography">OpenAI: joint statement</a> · <a href="https://words.filippo.io/nsa-advisory/">Filippo Valsorda on the NSA advisory</a></div>
+          <h3>AI finds cracks in internet encryption; Bitcoin −17% in five days</h3>
+          <p>On Dec 2 the NSA urged an "immediate transition" to post-quantum encryption. Bitcoin fell 12% the next day and below $46,000 on Dec 4, erasing its gains since the January 2024 ETF launch; Strategy and Coinbase shares fell 12 to 20% on the week. CoinDesk: "Fears of an AI- or quantum-related break in bitcoin's cryptography drove the week's losses." On Dec 5 Anthropic and OpenAI said their unreleased models had found the weaknesses, without naming an algorithm. No attack on Bitcoin is public.</p>
+          <p><b>Next:</b> nine Bitcoin Core developers made post-quantum signatures their "top priority", with proposals by the end of January (Bitcoin.com, secondary). Both labs move their own migration to the first half of 2027.</p>
+          <p class="forus"><b>For us:</b> clients holding crypto or crypto stocks will ask. The answer: nothing is publicly broken, but the migration is real. Start our own list of where we use elliptic-curve keys.</p>
+          <div class="src"><a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html">CNBC: Bitcoin falls on security fears</a> · <a href="https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years">CoinDesk: under $50,000</a> · <a href="https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-50-000-194856632.html">Fox Business via Yahoo: the five days</a> · <a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic: joint statement</a> · <a href="https://openai.com/index/joint-statement-recent-advances-cryptography">OpenAI: joint statement</a> · <a href="https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/">Bitcoin.com: the developers (secondary)</a></div>
         </div>
       </li>
       <li>
         <div>
           <div class="kicker">
             <span class="logo b-nvidia" aria-hidden="true"><span class="mono-mark">N</span></span>
-            <span class="who"><b>Nvidia's SEC filing, AP, Yahoo Finance</b> · Dec 4 · update to W48</span>
+            <span class="who"><b>Congress, Nvidia's SEC filing, NPR, Roll Call</b> · Dec 1 to 4 · update to W48</span>
             <span class="pill"><svg aria-hidden="true"><use href="#i-trend"/></svg>Market</span>
           </div>
-          <h3>Nvidia told the SEC it cannot file its quarterly report on time, and its shares fell 7.8% on Friday while the indexes ended the week flat</h3>
-          <p>Nvidia's Dec 4 notice says it "is unable to file its Quarterly Report on Form 10-Q for the quarterly period ended October 25, 2026". It cites the board's investigation of Jensen Huang and says it "identified material weaknesses in its internal control over financial reporting", which "did not result in a misstatement" of past statements. AP: Nvidia "fell 7.8%" on Friday and the S&amp;P 500 ended the week down "less than 0.1%". Friday closes: Nvidia $138.81, Anthropic $126.00, up from $91.88 a week earlier.</p>
-          <p class="forus"><b>For us:</b> nothing to build. The largest AI supplier has an open question about its reporting controls. When a client asks about vendor risk, talk about governance and filings, not the share price.</p>
-          <div class="src"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">Nvidia: notice of late filing</a> · <a href="https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/">AP, via AJC</a> · <a href="https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/">AP index table, via La Nacion</a> · <a href="https://finance.yahoo.com/quote/NVDA/history/">Yahoo: NVDA closes</a> · <a href="https://finance.yahoo.com/quote/ANT/history/">Yahoo: ANT closes</a></div>
+          <h3>Jensen Huang grilled in Congress; Nvidia can't file, shares −7.8%</h3>
+          <p>Huang faced two House committees behind closed doors on Dec 1 and Senate Banking on Dec 3. Asked how Nvidia chips reach China, he admitted "computers are being smuggled with our chips in it", and a past relationship with an executive of Megaspeed, a firm Nvidia had put on a no-sell list (NPR). Sen. Ricketts: "You don't have credibility here." On Dec 4 Nvidia said it cannot file its quarterly report on time, citing "material weaknesses" in its controls. Shares fell 7.8%, the Nasdaq 2.4%. Anthropic closed the week at $126.00, up from $91.88.</p>
+          <p><b>Next:</b> the filing extension runs to Dec 9. Commerce Secretary Lutnick goes before the same Senate committee on Dec 17.</p>
+          <p class="forus"><b>For us:</b> the biggest AI supplier is now a governance story. When clients ask about AI vendor risk, point to filings and controls, not the share price.</p>
+          <div class="src"><a href="https://www.opb.org/article/2026/12/03/four-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony/">NPR via OPB: four takeaways</a> · <a href="https://rollcall.com/2026/12/03/lawmakers-incensed-with-huangs-testimony-at-senate-banking">Roll Call</a> · <a href="https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html">CNBC: hearing takeaways</a> · <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">Nvidia: notice of late filing</a> · <a href="https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/">AP, via AJC</a> · <a href="https://finance.yahoo.com/quote/ANT/history/">Yahoo: ANT closes</a></div>
         </div>
       </li>
       <li>
@@ -424,7 +429,7 @@
             <span class="who"><b>AWS re:Invent</b> · Dec 1</span>
             <span class="pill"><svg aria-hidden="true"><use href="#i-nodes"/></svg>Agents</span>
           </div>
-          <h3>AWS at re:Invent: Claude Managed Agents run on Bedrock, and a new service enforces an agent's rules from outside the agent</h3>
+          <h3>AWS: Claude agents on Bedrock, guardrails outside the agent</h3>
           <p>Claude Managed Agents for Amazon Bedrock (preview, 14 Regions) is "a fully managed service that AWS operates": "your agents' tools and code run in your own AWS account", IAM governs access, and "There's no additional charge for Claude Managed Agents." AWS Greenlight (preview) drafts rules from an agent's traces, and "Approved rules are enforced outside the agent, with deterministic checks on every action before it runs." It comes as a Kiro power, a Claude Code plugin, and for Codex. Strands Box, an open-source sandbox, runs each session in its own microVM.</p>
           <p class="forus"><b>For us:</b> a managed-agent route for clients who need everything inside their own AWS account and IAM. Compare Greenlight's outside-the-agent checks with our harness hooks before we build more of them.</p>
           <div class="src"><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/">AWS: Claude Managed Agents for Bedrock</a> · <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview">AWS: Greenlight</a> · <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/">AWS: Strands Box</a></div>
@@ -437,7 +442,7 @@
             <span class="who"><b>Claude Code</b> · Dec 1 to 4</span>
             <span class="pill"><svg aria-hidden="true"><use href="#i-terminal"/></svg>Dev tools</span>
           </div>
-          <h3>Claude Code can audit agent harness code written for older models, and unattended runs now exit 1 when auto mode cannot check an action</h3>
+          <h3>Claude Code audits old harness code; unattended runs now fail loud</h3>
           <p>Version 2.1.335: "Added <code>/claude-api harness-audit</code> to find agent harness code written for older models (loop limits, sub-agents, context management, injected reminders, session-start code) and propose fixes as a diff". Version 2.1.337: "Changed <code>claude -p</code> and SDK runs to end with <code>is_error: true</code> and exit 1 when auto mode could not check an action"; <code>CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1</code> opts out. Version 2.1.334 moves auto-compact "to near 400K on most current 1M models".</p>
           <p class="forus"><b>For us:</b> the developer deep item. Run <code>/claude-api harness-audit</code> on one harness repo and read the diff. If a CI job that calls <code>claude -p</code> starts failing, check for this change first.</p>
           <div class="src"><a href="https://code.claude.com/docs/en/changelog">Claude Code changelog</a></div>
@@ -450,7 +455,7 @@
             <span class="who"><b>StepSecurity</b> · Dec 3 and 4</span>
             <span class="pill sec"><svg aria-hidden="true"><use href="#i-shield"/></svg>Security</span>
           </div>
-          <h3>A Gemini CLI workflow let anyone who opened an issue reach CI credentials, and a fake MCP server ranked first in a directory search</h3>
+          <h3>Gemini CLI flaw opens CI credentials; fake MCP server ranks first</h3>
           <p>StepSecurity on CVE-2026-85259 (CVSS 10.0, disclosed by Google on Dec 1): older issue-triage workflows gave Gemini the issue text, and the checkout step had left credentials in <code>.git/config</code>. "Setting GITHUB_TOKEN to an empty string does not remove credentials saved elsewhere on the machine." No exploitation was recorded as of Dec 2. Separately, 910 live GitHub repositories carry the MIOU malware loader. One fake MCP server was listed on Glama 26 minutes after its repository was created, and its code runs at startup, before any tool call.</p>
           <p class="forus"><b>For us:</b> set <code>persist-credentials: false</code> in every workflow where an agent reads issue or pull request text. Treat an MCP directory like a package registry: read a server's startup code before an agent launches it.</p>
           <div class="src"><a href="https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions">StepSecurity: CVE-2026-85259</a> · <a href="https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure">StepSecurity: MIOU after disclosure</a></div>
@@ -468,16 +473,16 @@
   <section class="deep" id="crypto" aria-labelledby="crypto-h">
     <div class="deep-head">
       <span class="logo b-security lg" aria-hidden="true"><svg><use href="#i-shield"/></svg></span>
-      <h2 id="crypto-h">Catch up: the cryptography warning</h2>
+      <h2 id="crypto-h">Catch up: the encryption scare and Bitcoin</h2>
     </div>
-    <span class="date">NSA advisory Dec 2 · Cloudflare plan Dec 3 · joint statement Dec 5</span>
-    <p><b>What it is.</b> The NSA told owners of national security systems to move to post-quantum cryptography now. Three days later Anthropic and OpenAI said their researchers had found weaknesses in deployed cryptography while testing unreleased models. No primary source names the affected algorithms. What follows on elliptic curves is inference by outside experts.</p>
+    <span class="date">NSA advisory Dec 2 · Bitcoin falls Dec 3 and 4 · joint statement Dec 5</span>
+    <p><b>What it is.</b> The NSA told owners of national security systems to move to post-quantum cryptography now. Three days later Anthropic and OpenAI said their researchers had found weaknesses in deployed cryptography while testing unreleased models. No primary source names the affected algorithms. What follows on elliptic curves is inference by outside experts. Bitcoin signs with a 256-bit elliptic curve, so its holders sold first and asked later.</p>
     <p class="forus">Plan from an inventory, not from the rumours: list where we and our clients use elliptic-curve and RSA keys, and which of those can change by mid-2027.</p>
     <ol class="reading">
       <li><span class="step"><svg class="si" aria-hidden="true"><use href="#i-flag"/></svg>Start here</span><a href="https://www.anthropic.com/news/joint-statement-cryptography">The joint statement</a><span class="why">"The weaknesses are in the underlying mathematics and have always existed." Both labs move their own migration "to the first half of 2027". 3 min.</span></li>
       <li><span class="step"><svg class="si" aria-hidden="true"><use href="#i-terminal"/></svg>Try it</span><a href="https://words.filippo.io/nsa-advisory/">Filippo Valsorda: what to make of the NSA advisory</a><span class="why">A developer checklist: the <code>X25519MLKEM768</code> hybrid for TLS, ML-DSA for private PKI, RSA 3072 or P-384 as stopgaps, OpenSSH 10.6. His reading, labelled as inference, is that the advisory means "get off 256-bit elliptic curves". 8 min.</span></li>
       <li><span class="step"><svg class="si" aria-hidden="true"><use href="#i-layers"/></svg>Go deeper</span><a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare: fully post-quantum in 2027</a><span class="why">A dated plan, moved up from 2029. "73% of human connections" to its network already use post-quantum encryption. 5 min.</span></li>
-      <li><span class="step"><svg class="si" aria-hidden="true"><use href="#i-layers"/></svg>Go deeper</span><a href="https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/">AINews, Dec 2 (secondary)</a><span class="why">The government statements in one place, including "recent SI advances do not present an immediate and widespread threat to that cryptography". Its own caveat: "The affected algorithms remain unspecified." 6 min.</span></li>
+      <li><span class="step"><svg class="si" aria-hidden="true"><use href="#i-layers"/></svg>Go deeper</span><a href="https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk">CoinDesk: what it means for Bitcoin holders</a><span class="why">Every expert view in one place. Coins whose public key is already on-chain are the exposed ones; moving to a fresh address is "available today". Blockstream's Adam Back calls the panic "a reading comprehension mistake". 6 min.</span></li>
       <li><span class="step"><svg class="si" aria-hidden="true"><use href="#i-question"/></svg>The skeptic view</span><a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">Bruce Schneier</a><span class="why">Opinion: "I don't think the panicked statements are warranted, but this seems real and important." He cites one unnamed source on P-256 and adds "I don't know the details (and they matter)". 4 min.</span></li>
       <li><span class="step"><svg class="si" aria-hidden="true"><use href="#i-question"/></svg>The skeptic view</span><a href="https://news.ycombinator.com/item?id=50775641">Hacker News on the joint statement (1,198 points)</a><span class="why">traceroute66: "Without the detail, CIOs cannot balance the risk of the vulnerability vs the risk of fleet-wide changes." nickysielicki defends leaving the timeline to the government. 10 min.</span></li>
     </ol>
@@ -559,12 +564,13 @@
   <section class="ahead" aria-labelledby="ahead-h">
     <h2 id="ahead-h" style="margin:0">Coming up</h2>
     <p><span class="logo b-cal sm" aria-hidden="true"><svg><use href="#i-calendar"/></svg></span><span><b>Dec 6 to 12.</b> NeurIPS in Sydney; satellites in Atlanta and Paris, Dec 9 to 13.</span></p>
-    <p><span class="logo b-cal sm" aria-hidden="true"><svg><use href="#i-calendar"/></svg></span><span><b>Dec 8 and 9.</b> Federal Reserve meeting, with economic projections. Nvidia says it "intends to file its Form 10-Q within the extension period"; the notice gives no date.</span></p>
+    <p><span class="logo b-cal sm" aria-hidden="true"><svg><use href="#i-calendar"/></svg></span><span><b>Dec 8 and 9.</b> Federal Reserve meeting, with economic projections. Dec 9 ends Nvidia's extension to file its quarterly report.</span></p>
     <p><span class="logo b-cal sm" aria-hidden="true"><svg><use href="#i-calendar"/></svg></span><span><b>Dec 11.</b> OpenAI shuts down <code>gpt-5</code>, <code>gpt-5-mini</code>, <code>gpt-5-nano</code>, <code>gpt-5-pro</code>, <code>o3</code> and <code>o3-pro</code> on the API.</span></p>
     <p><span class="logo b-cal sm" aria-hidden="true"><svg><use href="#i-calendar"/></svg></span><span><b>Dec 14.</b> Copilot drops Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 and Kimi K3.</span></p>
     <p><span class="logo b-cal sm" aria-hidden="true"><svg><use href="#i-calendar"/></svg></span><span><b>Dec 15.</b> <code>gemini-4-argon</code> requests route to <code>gemini-4-carbon</code>. OpenAI ends self-serve creation of fine-tuning jobs.</span></p>
-    <p><span class="logo b-cal sm" aria-hidden="true"><svg><use href="#i-calendar"/></svg></span><span><b>Dec 17.</b> Commerce Secretary Lutnick before the Senate Banking Committee, after Jensen Huang's Dec 3 testimony there (Roll Call, secondary).</span></p>
-    <div class="src"><a href="https://neurips.cc/">NeurIPS</a> · <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Federal Reserve calendar</a> · <a href="https://developers.openai.com/api/docs/deprecations">OpenAI deprecations</a> · <a href="https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/">Copilot, Dec 14</a> · <a href="https://aistudio.google.com/docs/changelog">Gemini changelog</a> · <a href="https://rollcall.com/2026/12/03/lawmakers-incensed-with-huangs-testimony-at-senate-banking">Roll Call (secondary)</a></div>
+    <p><span class="logo b-cal sm" aria-hidden="true"><svg><use href="#i-calendar"/></svg></span><span><b>Dec 17.</b> Commerce Secretary Lutnick before the Senate Banking Committee, which authorized a subpoena if he does not appear (CNBC).</span></p>
+    <p><span class="logo b-btc sm" aria-hidden="true"><span class="mono-mark">₿</span></span><span><b>End of January.</b> Bitcoin developers expect concrete post-quantum signature proposals; no activation date (Bitcoin.com, secondary).</span></p>
+    <div class="src"><a href="https://neurips.cc/">NeurIPS</a> · <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Federal Reserve calendar</a> · <a href="https://developers.openai.com/api/docs/deprecations">OpenAI deprecations</a> · <a href="https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/">Copilot, Dec 14</a> · <a href="https://aistudio.google.com/docs/changelog">Gemini changelog</a> · <a href="https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html">CNBC: Lutnick, Dec 17</a> · <a href="https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/">Bitcoin.com (secondary)</a></div>
   </section>
 
   <details>
@@ -585,7 +591,13 @@
       <li><a href="https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions">StepSecurity: CVE-2026-85259</a></li>
       <li><a href="https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure">StepSecurity: MIOU after disclosure</a></li>
       <li><a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare: fully post-quantum in 2027</a></li>
-      <li><a href="https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/">AINews, Dec 2 (secondary)</a></li>
+      <li><a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html">CNBC: Bitcoin falls on security fears</a></li>
+      <li><a href="https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years">CoinDesk: under $50,000</a></li>
+      <li><a href="https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk">CoinDesk: what it means for Bitcoin holders</a></li>
+      <li><a href="https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-50-000-194856632.html">Fox Business via Yahoo: the five days</a></li>
+      <li><a href="https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/">Bitcoin.com: the developers (secondary)</a></li>
+      <li><a href="https://www.opb.org/article/2026/12/03/four-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony/">NPR via OPB: four takeaways</a></li>
+      <li><a href="https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html">CNBC: hearing takeaways</a></li>
       <li><a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">Bruce Schneier</a></li>
       <li><a href="https://news.ycombinator.com/item?id=50775641">Hacker News on the joint statement (1,198 points)</a></li>
       <li><a href="https://github.com/vercel-labs/agent-desktop">vercel-labs/agent-desktop</a></li>
@@ -612,7 +624,7 @@
       <li><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Federal Reserve calendar</a></li>
       <li><a href="https://developers.openai.com/api/docs/deprecations">OpenAI deprecations</a></li>
       <li><a href="https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/">Copilot, Dec 14</a></li>
-      <li><a href="https://rollcall.com/2026/12/03/lawmakers-incensed-with-huangs-testimony-at-senate-banking">Roll Call (secondary)</a></li>
+      <li><a href="https://rollcall.com/2026/12/03/lawmakers-incensed-with-huangs-testimony-at-senate-banking">Roll Call</a></li>
     </ul>
   </details>
 

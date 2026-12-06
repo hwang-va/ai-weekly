@@ -1,6 +1,6 @@
 # AI Weekly
 
-The week's AI news that matters for how we build software, from public sources only. A new issue comes out every Monday. It is written by Hai Wang with Claude for AI Labs at Valitana.
+The week's AI news that matters for how we build software, from public sources only. A new issue comes out every Monday. It is written by Hai Wang with Claude for AI Labs.
 
 **Read it here: https://hwang-va.github.io/ai-weekly/**
 
